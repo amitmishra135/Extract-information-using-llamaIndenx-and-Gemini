@@ -4,7 +4,7 @@ setup(
     name = 'QApplication',
     version= '0.0.1',
     author= 'amit mishra',
-    author_email= 'mishraamit9129@gmail.com',
+    author_email= 'mishraamit@gmail.com',
     packages= find_packages(),
     install_requires = []
 
